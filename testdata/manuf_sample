@@ -1,0 +1,18 @@
+# Sample manuf file for testing
+# Format: OUI<TAB>Vendor<TAB>Comment
+#
+00:00:00	00:00:00	Officially Xerox, but 0:0:0:0:0:0 is more common
+00:00:01	Xerox	Xerox Corporation
+00:00:02	Xerox	Xerox Corporation
+00:00:03	Xerox	Xerox Corporation
+00:00:0C	Cisco	Cisco Systems, Inc
+00:00:0E	Fujitsu	Fujitsu Limited
+00:00:0F	NeXT	NeXT Computer
+00:01:02	BBN	BBN Internal Usage (not registered)
+00:50:56	VMware	VMware, Inc.
+00:A0:C9	Intel	Intel Corporation
+08:00:20	Sun	Sun Microsystems
+3C:97:0E	Wistron	Wistron Corporation
+F0:4D:A2	Dell	Dell Inc.
+A4:5E:60	Apple	Apple, Inc.
+B8:27:EB	RaspberryPi	Raspberry Pi Trading Ltd
